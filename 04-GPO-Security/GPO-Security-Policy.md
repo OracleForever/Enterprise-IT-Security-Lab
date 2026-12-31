@@ -77,7 +77,7 @@ Computer Configuration
 
 ### 配置截图
 
-![Account Lockout Policy](../08-Screenshots/-Account-Lockout-Policy.png)
+![Account Lockout Policy](../08-Screenshots/02-Account-Lockout-Policy.png)
 
 注意：上面的图片路径按照现有截图清单中的文件名 `-Account-Lockout-Policy.png` 编写。如果文件资源管理器显示的实际文件名不同，只修改这一处路径，使其与实际文件名一致。
 
