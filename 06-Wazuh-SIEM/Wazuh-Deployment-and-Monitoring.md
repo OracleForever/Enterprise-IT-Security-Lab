@@ -51,7 +51,7 @@ sudo systemctl status wazuh-dashboard
 
 ![Wazuh Services 1](../08-Screenshots/16-WAZUH01-Services-1.png)
 
-![Wazuh Services 2](../08-Screenshots/16-WAZUH01-Services-2. png)
+![Wazuh Services 2](../08-Screenshots/16-WAZUH01-Services-2.png)
 
 ### Dashboard 截图
 
