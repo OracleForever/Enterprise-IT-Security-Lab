@@ -145,7 +145,7 @@ Get-Service WazuhSvc
 
 ### Sysmon 截图
 
-![CLIENT01 Sysmon Events](../08-Screenshots/23-CLIENT01-Sysmon- Events.png)
+![CLIENT01 Sysmon Events](../08-Screenshots/23-CLIENT01-Sysmon-Events.png)
 
 ![DC01 Sysmon Events 1](../08-Screenshots/25-WAZUH-DC01-Sysmon-Events-1.png)
 
