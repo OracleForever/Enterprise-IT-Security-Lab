@@ -196,7 +196,7 @@ auditpol /get /category:*
 
 ![Group Member Added Event 4728](../08-Screenshots/31-DC01-Group-Member-Added-4728.png)
 
-![Group Member Removed Event 4729](../08-Screenshots/32-DC01-Group-Member-Removed-4729,png)
+![Group Member Removed Event 4729](../08-Screenshots/32-DC01-Group-Member-Removed-4729.png)
 
 ![User Deleted Event 4726](../08-Screenshots/33-DC01-User-Deleted-4726.png)
 
