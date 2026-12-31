@@ -111,7 +111,7 @@ lab.audit
 
 ### 本地日志证据
 
-![Group Member Removed 4729](../08-Screenshots/32-DC01-Group-Member-Removed-4729,png)
+![Group Member Removed 4729](../08-Screenshots/32-DC01-Group-Member-Removed-4729.png)
 
 ### Wazuh 检索证据
 
